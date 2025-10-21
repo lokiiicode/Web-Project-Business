@@ -1,0 +1,271 @@
+:root{
+    --pers: #181A2F;
+    --sec: #242e49;
+    --ter: #37415c;
+    --fort: #fda481;
+    --fift: #B4182D;
+    --sixs: #54162B;
+}
+html{
+    scroll-behavior: smooth;
+}
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    font-style: italic;
+    line-height: 1.6;
+    color: var(--fort);
+    background-color: var(--pers);
+    scroll-behavior: smooth; 
+}
+
+.container {
+    width: 90%; 
+    max-width: 1200px;
+    margin: auto;
+    overflow: hidden;
+    padding: 20px 0;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2.5em; 
+    color: var(--fift); 
+    transition: color 0.3s ease; 
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: color 0.3s ease; 
+}
+
+/* --- Navigation & Header --- */
+header {
+    background: var(--pers);
+    padding: 10px 0;
+    border-bottom: 3px solid var(--sixs);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.nav-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h1 {
+    color: #333;
+    font-size: 1.8em;
+    margin: 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    font-weight: bold;
+    padding: 5px 10px;
+}
+
+nav ul li a:hover {
+    color: var(--fift);
+    transform: scale(1.05); 
+}
+
+.btn {
+    display: inline-block;
+    background: var(--pers);
+    color: var(--fort);
+    padding: 12px 25px; 
+    border-radius: 5px;
+    margin-top: 15px;
+    text-transform: uppercase;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+    background: var(--ter);
+    transform: translateY(-2px); 
+}
+
+/* --- Hero (Home) Section --- */
+.hero {
+    background: url('bgspam.png') no-repeat center center/cover;
+    color: var(--fort);
+    text-align: center;
+    font-style: bold;
+    padding: 100px 0;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.hero h2 {
+    color: var(--fort);
+    font-size: 3.5em; 
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.3em; 
+    margin-bottom: 20px;
+}
+
+/* --- General Section Styling --- */
+section {
+    padding: 80px 0; 
+    transition: background 0.10s ease;
+}
+
+.about {
+    background: var(--pers);
+    border-bottom: 3px solid var(--sixs);
+}
+
+/* --- Services Section --- */
+.services {
+    background: var();
+    border-bottom: 3px solid var(--sixs);
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+    gap: 30px;
+    text-align: center;
+}
+
+.service-item {
+    background: var(--sec);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease; 
+}
+
+/* Hover effect for services for a smooth lift */
+.service-item:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2); 
+}
+
+.service-item img {
+    width: 100%;
+    max-height: 200px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+.service-item h3 {
+    color: var(--fort);
+    margin-bottom: 10px;
+}
+
+/* --- Contact Section --- */
+.contact {
+    background: var(--pers);
+    text-align: center;
+    border-bottom: 3px solid var(--sixs);
+}
+
+.social-icon{
+    color: var(--fort);
+    transition: color 0.2s;
+    text-decoration: none;
+    margin: 0 10px;
+}
+.social-icon:hover{
+    color: var(--fift);
+}
+.contact-info p {
+    margin: 5px 0;
+}
+
+/* --- Footer --- */
+footer {
+    background: var(--sec);
+    color: var(--fort);
+    text-align: center;
+    padding: 25px 0; 
+    font-size: 0.9em;
+}
+
+/* --- Responsive Adjustments (Media Queries) --- */
+
+/* Tablet View (smaller than 900px) */
+@media (max-width: 900px) {
+    .container {
+        width: 95%; 
+    }
+    
+    .service-grid {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
+    
+    .hero h2 {
+        font-size: 3em;
+    }
+}
+
+/* Mobile View (smaller than 600px) */
+@media (max-width: 600px) {
+    .nav-content {
+        flex-direction: column; 
+    }
+
+    .logo {
+        margin-bottom: 10px;
+    }
+
+    nav ul {
+        flex-wrap: wrap; 
+        justify-content: center;
+    }
+
+    nav ul li {
+        margin: 5px 10px; 
+    }
+    
+    section {
+        padding: 60px 0; 
+    }
+
+    .hero {
+        padding: 80px 0;
+    }
+    
+    .hero h2 {
+        font-size: 2.2em;
+    }
+
+    .hero p {
+        font-size: 1.1em;
+    }
+
+    h2 {
+        font-size: 2em; 
+        margin-bottom: 30px;
+    }
+    
+    .service-grid {
+        grid-template-columns: 1fr; 
+    }
+}
